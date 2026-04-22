@@ -142,8 +142,10 @@
                         <tkcontrols:SettingsExpander.Items>
                             <tkcontrols:SettingsCard
                                 Name="ZoomItDemoTypeFile"
-                                x:Uid="ZoomIt_DemoType_File"
-                                Description="{x:Bind ViewModel.DemoTypeFile, Mode=OneWay}">
+                                x:Uid="ZoomIt_DemoType_File">
+                                <tkcontrols:SettingsCard.Description>
+                                    <TextBlock Text="{x:Bind ViewModel.DemoTypeFile, Mode=OneWay}" AutomationProperties.LiveSetting="Polite" />
+                                </tkcontrols:SettingsCard.Description>
                                 <Button x:Uid="ZoomIt_DemoType_File_BrowseButton" Command="{x:Bind ViewModel.SelectDemoTypeFileCommand, Mode=OneWay}" />
                             </tkcontrols:SettingsCard>
                             <tkcontrols:SettingsCard Name="ZoomItDemoTypeToggleUserDrivenMode" ContentAlignment="Left">
@@ -193,8 +195,10 @@
                             <tkcontrols:SettingsCard
                                 Name="ZoomItBreakSoundFile"
                                 x:Uid="ZoomIt_Break_SoundFile"
-                                Description="{x:Bind ViewModel.BreakSoundFile, Mode=OneWay}"
                                 Visibility="{x:Bind ViewModel.BreakPlaySoundFile, Mode=OneWay}">
+                                <tkcontrols:SettingsCard.Description>
+                                    <TextBlock Text="{x:Bind ViewModel.BreakSoundFile, Mode=OneWay}" AutomationProperties.LiveSetting="Polite" />
+                                </tkcontrols:SettingsCard.Description>
                                 <Button x:Uid="ZoomIt_Break_SoundFile_BrowseButton" Command="{x:Bind ViewModel.SelectBreakSoundFileCommand, Mode=OneWay}" />
                             </tkcontrols:SettingsCard>
                             <tkcontrols:SettingsCard Name="ZoomItBreakTimerOpacity" x:Uid="ZoomIt_Break_TimerOpacity">
@@ -230,8 +234,10 @@
                             <tkcontrols:SettingsCard
                                 Name="ZoomItBreakBackgroundFile"
                                 x:Uid="ZoomIt_Break_BackgroundFile"
-                                Description="{x:Bind ViewModel.BreakBackgroundFile, Mode=OneWay}"
                                 Visibility="{x:Bind ViewModel.BreakShowBackgroundFile, Mode=OneWay}">
+                                <tkcontrols:SettingsCard.Description>
+                                    <TextBlock Text="{x:Bind ViewModel.BreakBackgroundFile, Mode=OneWay}" AutomationProperties.LiveSetting="Polite" />
+                                </tkcontrols:SettingsCard.Description>
                                 <Button x:Uid="ZoomIt_Break_BackgroundFile_BrowseButton" Command="{x:Bind ViewModel.SelectBreakBackgroundFileCommand, Mode=OneWay}" />
                             </tkcontrols:SettingsCard>
                             <tkcontrols:SettingsCard
